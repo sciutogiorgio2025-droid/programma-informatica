@@ -1,0 +1,18 @@
+#include <stdio.h>
+#include <wasi/api.h>
+
+int main(void) {
+ int a, b ,c;
+    float media;
+    printf("inserisci un numero intero\n");
+    scanf ("%d", &a);
+    printf("inserisci un numero intero\n");
+    scanf ("%d", &b);
+    printf("inserisci un numero intero\n");
+    scanf ("%d", &c);
+    media=(float)(a+b+c)/3;
+    printf("la media tra %d, %d, %d, è %f\n", a, b, c, media);
+    
+        
+        
+}
