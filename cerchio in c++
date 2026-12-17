@@ -1,0 +1,16 @@
+#include <stdio.h>
+
+    int main(void) {
+    float raggio,area,circonferenza;
+    printf("inserisci il raggio del cerchio\n");
+    scanf("%f",&raggio);
+    circonferenza=2*3.14*raggio;
+    area=3.14*raggio*raggio;
+        printf("la circonferenza del cerchio è %g,\n",circonferenza);
+        printf("l'area del cerchio è %g,\n",area);
+    
+
+    
+  
+    
+}
