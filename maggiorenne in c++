@@ -1,0 +1,17 @@
+#include <iostream>
+
+using namespace std;
+
+int main() {
+    int età;
+
+    cout << "Inserisci la tua eta"<<endl;
+    cin >> età;
+
+    if (età >= 18)
+        cout << "Sei maggiorenne" << endl;
+    else
+        cout << "Sei minorenne" << endl;
+
+    return 0;
+}
