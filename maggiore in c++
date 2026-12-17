@@ -1,0 +1,16 @@
+#include <iostream>
+
+using namespace std;
+
+int main() {
+    int x;
+
+    cout << "Inserisci un numero intero" <<endl;
+    cin >> x;
+    if (x >= 0)
+    cout << "Il numero inserito è maggiore o uguale a zero\n";
+    else
+     cout << "Il numero inserito è minore di zero\n";
+
+    return 0;
+}
