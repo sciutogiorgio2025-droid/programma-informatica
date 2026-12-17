@@ -1,0 +1,20 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    double c, totale_netto, totale_con_iva;
+    int q;
+
+    cout << "Inserisci il costo unitario del prodotto: ";
+    cin >> c;
+    cout << "Inserisci la quantita' da acquistare: ";
+    cin >> q;
+
+    totale_netto = c * q;
+    totale_con_iva = totale_netto + (totale_netto * 0.22);
+    
+    cout << "Il prezzo totale senza IVA e': " << totale_netto << " euro" << endl;
+    cout << "Il prezzo totale inclusa IVA (22%) e': " << totale_con_iva << " euro" << endl;
+
+    return 0;
+}
